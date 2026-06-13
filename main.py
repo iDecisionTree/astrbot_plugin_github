@@ -9,9 +9,9 @@ from astrbot.api import logger, AstrBotConfig
 
 @register("astrbot_plugin_github", "DecisionTree", "GitHub 仓库订阅与监控插件", "1.0.0")
 class GitHubPlugin(Star):
-    def __init__(self, context: Context, config: AstrBotConfig):
+    def __init__(self, context: Context, config: AstrBotConfig = None):
         super().__init__(context)
-        self.config = config
+        self.config = config or AstrBotConfig()
         self.poll_task = None
         self._running = False
 
