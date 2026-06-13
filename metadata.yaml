@@ -4,3 +4,5 @@ desc: github。
 version: v1.0.0
 author: DecisionTree
 repo: https://github.com/iDecisionTree/astrbot_plugin_github
+support_platforms:
+  - aiocqhttp

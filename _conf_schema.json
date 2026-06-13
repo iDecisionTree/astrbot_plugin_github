@@ -1,0 +1,20 @@
+{
+  "github_token": {
+    "description": "GitHub Personal Access Token",
+    "type": "string",
+    "hint": "可选。设置后可以提高 API 请求频率限制（5000次/小时 vs 60次/小时）。在 GitHub Settings > Developer settings > Personal access tokens 创建",
+    "obvious_hint": true
+  },
+  "poll_interval": {
+    "description": "轮询间隔（秒）",
+    "type": "int",
+    "default": 600,
+    "hint": "检查仓库更新的时间间隔，默认 600 秒（10分钟）。注意 GitHub API 频率限制"
+  },
+  "commits_count": {
+    "description": "默认获取提交数量",
+    "type": "int",
+    "default": 5,
+    "hint": "/g commits 指令默认显示的提交数量，最大 20"
+  }
+}
